@@ -1,15 +1,9 @@
 # Chiral Cosmic Circulation, Quantum Superfluid Graviton Wavefunctions, and 3D Inverse Spectral Tomography of the Closed Universe
 
-
-[![DOI](https://zenodo.org/badge/github/1475064416.svg)](https://doi.org/10.5281/zenodo.24615556)
-
-
 [![ORCID](https://shields.io)](https://orcid.org)
 [![License: MIT](https://shields.io)](https://opensource.org)
 [![Python 3.10+](https://shields.io)](https://python.org)
 [![Protocol: Zero Free Parameters](https://shields.io)](#)
-https://doi.org/10.5281/zenodo.24615556
-[![DOI](https://zenodo.org/badge/github/1475064416.svg)](https://doi.org/10.5281/zenodo.24615556)]
 
 **Author:** Ehab Mohamed Abdel Gwad Manse  
 **Affiliation:** Independent Researcher, Cairo, Egypt  
