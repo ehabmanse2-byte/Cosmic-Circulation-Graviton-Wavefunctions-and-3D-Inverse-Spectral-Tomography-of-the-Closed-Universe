@@ -4,6 +4,7 @@
 [![License: MIT](https://shields.io)](https://opensource.org)
 [![Python 3.10+](https://shields.io)](https://python.org)
 [![Protocol: Zero Free Parameters](https://shields.io)](#)
+[![DOI](https://zenodo.org/badge/github/1475064416.svg)](https://doi.org/10.5281/zenodo.24615556)
 
 **Author:** Ehab Mohamed Abdel Gwad Manse  
 **Affiliation:** Independent Researcher, Cairo, Egypt  
