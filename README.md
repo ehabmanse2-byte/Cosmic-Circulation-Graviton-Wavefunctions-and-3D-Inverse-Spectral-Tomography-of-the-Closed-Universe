@@ -29,8 +29,6 @@ Building directly upon our preceding foundational studies (**Paper I** and **Pap
 
 ## Interactive Google Colab & Repository Structure
 
-*(Replace `YOUR_SIM_X_LINK` below with your shared Google Colab URLs matching the paper's Code & Data Availability section)*
-
 | Simulation Notebook | Cloud Execution | Output Figure | Physical Scope & Numerical Method |
 | :--- | :---: | :--- | :--- |
 | `Simulation_1_Graviton_Wave_Newtonian_MCMC.ipynb` | [![Open In Colab](https://google.com)]([https://google.com](https://colab.research.google.com/drive/1eFRjgQSXLgEeV5iCSZS7xt9hkCzNK9pj)) | `fig1_graviton_wave_mcmc.png` | Scale-invariant graviton wave quantum ($m_g$ from Hydrogen Bohr orbit & Earth-Sun orbit), exact Euler–Madelung Newtonian reduction ($g_\oplus$), parameter-free Bohr–Wheeler/chiral nuclear stability ($\mathcal{W}_{\text{nuc}} \leq 1$), event-horizon wavefunction collapse ($|\Psi_g|^2 \to 0$), Mercury perihelion advance, 28 lunar mansions precession, and 50k-step MCMC. |
